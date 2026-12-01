@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc2acaac6c5d45c9b52f770dfd9e6bfb, type: 3}
+  m_Name: FortTile
+  m_EditorClassIdentifier: Unity.2D.Tilemap.Extras.Editor::UnityEngine.Tilemaps.AutoTileTemplate
+  width: 200
+  height: 100
+  maskType: 1
+  sprites:
+  - x: 56
+    y: 68
+    mask: 34
+  - x: 78
+    y: 68
+    mask: 40
+  - x: 100
+    y: 68
+    mask: 10
+  - x: 134
+    y: 68
+    mask: 34
+  - x: 156
+    y: 68
+    mask: 40
+  - x: 178
+    y: 68
+    mask: 10
+  - x: 56
+    y: 46
+    mask: 130
+  - x: 78
+    y: 46
+    mask: 170
+  - x: 100
+    y: 46
+    mask: 130
+  - x: 134
+    y: 46
+    mask: 130
+  - x: 156
+    y: 46
+    mask: 170
+  - x: 178
+    y: 46
+    mask: 130
+  - x: 56
+    y: 24
+    mask: 160
+  - x: 78
+    y: 24
+    mask: 40
+  - x: 100
+    y: 24
+    mask: 136
+  - x: 134
+    y: 24
+    mask: 160
+  - x: 156
+    y: 24
+    mask: 40
+  - x: 178
+    y: 24
+    mask: 136

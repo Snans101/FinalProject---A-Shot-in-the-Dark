@@ -20,12 +20,16 @@ public class PlayerMove : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
+    private void FixedUpdate()
     {
         moveInput = walk.ReadValue<Vector2>();
         currentInputVector = Vector2.SmoothDamp(currentInputVector, moveInput, ref smoothInputVeclocity, smoothInputSpeed);
         transform.Translate(Vector3.up * currentInputVector.y * Time.deltaTime * speed);
         transform.Translate(Vector3.right * currentInputVector.x * Time.deltaTime * speed);
+    }
+    void Update()
+    {
+        
         if (walk.WasPressedThisFrame())
         {
             animatior.SetBool("isRunning", true);

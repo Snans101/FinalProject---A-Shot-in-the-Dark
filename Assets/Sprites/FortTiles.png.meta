@@ -1,0 +1,1016 @@
+fileFormatVersion: 2
+guid: 807a5ff91584c0747a1427d1ea450b95
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -625986644886222416
+    second: FortTiles_0
+  - first:
+      213: -5482480607112533759
+    second: FortTiles_1
+  - first:
+      213: 9030742369619175639
+    second: FortTiles_2
+  - first:
+      213: -4593515774402284644
+    second: FortTiles_3
+  - first:
+      213: 9025886859051910265
+    second: FortTiles_4
+  - first:
+      213: 3371871046515084707
+    second: FortTiles_5
+  - first:
+      213: -5520071516270414197
+    second: FortTiles_6
+  - first:
+      213: -4752164098603687500
+    second: FortTiles_7
+  - first:
+      213: 6760334558023268947
+    second: FortTiles_8
+  - first:
+      213: -6862086499640953703
+    second: FortTiles_9
+  - first:
+      213: 6088769134128740361
+    second: FortTiles_10
+  - first:
+      213: 6022770062762904900
+    second: FortTiles_11
+  - first:
+      213: 8346180821403280984
+    second: FortTiles_12
+  - first:
+      213: -2502408060111511658
+    second: FortTiles_13
+  - first:
+      213: -2455295510515233197
+    second: FortTiles_14
+  - first:
+      213: -2414084029949182775
+    second: FortTiles_15
+  - first:
+      213: -6793989994090505168
+    second: FortTiles_16
+  - first:
+      213: 2181493480060873968
+    second: FortTiles_17
+  - first:
+      213: -4694483980893276231
+    second: FortTiles_18
+  - first:
+      213: -5300744231293737270
+    second: FortTiles_19
+  - first:
+      213: -290239357929483200
+    second: FortTiles_20
+  - first:
+      213: 7025178907114728036
+    second: FortTiles_21
+  - first:
+      213: 5155322331414339574
+    second: FortTiles_22
+  - first:
+      213: 7821469586261554572
+    second: FortTiles_23
+  - first:
+      213: -6770623793351195110
+    second: FortTiles_24
+  - first:
+      213: 1607385039709241256
+    second: FortTiles_25
+  - first:
+      213: -5937224569334563525
+    second: FortTiles_26
+  - first:
+      213: -6731792850615974727
+    second: FortTiles_27
+  - first:
+      213: 5708810629278185562
+    second: FortTiles_28
+  - first:
+      213: -5662361021978653375
+    second: FortTiles_29
+  - first:
+      213: -5351886313538696164
+    second: FortTiles_30
+  - first:
+      213: 5471700082502124963
+    second: FortTiles_31
+  - first:
+      213: 8331756744855102532
+    second: FortTiles_32
+  - first:
+      213: -8553673182196148218
+    second: FortTiles_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FortTiles_0
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 64
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b90b6d867c0057f0800000000000000
+      internalID: -625986644886222416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_1
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 64
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109e61d6fe05ae3b0800000000000000
+      internalID: -5482480607112533759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 64
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d868379654a35d70800000000000000
+      internalID: 9030742369619175639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_3
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 64
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93399c9dbd8040c0800000000000000
+      internalID: -4593515774402284644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_4
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 64
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974c7a0f644624d70800000000000000
+      internalID: 9025886859051910265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_5
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 64
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3adc4f31ada4bce20800000000000000
+      internalID: 3371871046515084707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_6
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 64
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8633f9d334c463b0800000000000000
+      internalID: -5520071516270414197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_7
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 64
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1ec5c2eebec0eb0800000000000000
+      internalID: -4752164098603687500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_8
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 64
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a36c5767881dd50800000000000000
+      internalID: 6760334558023268947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_9
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 64
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994b5ea7fa8f4c0a0800000000000000
+      internalID: -6862086499640953703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_10
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 42
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9083b1f8447af7450800000000000000
+      internalID: 6088769134128740361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_11
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 42
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d07da467d259350800000000000000
+      internalID: 6022770062762904900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_12
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 42
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856abe2bc3793d370800000000000000
+      internalID: 8346180821403280984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_13
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 42
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f9afda029a54dd0800000000000000
+      internalID: -2502408060111511658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_14
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 42
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ec02dedb90dedd0800000000000000
+      internalID: -2455295510515233197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_15
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 42
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc7fe87d537f7ed0800000000000000
+      internalID: -2414084029949182775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_16
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 42
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c5da2b816e6b1a0800000000000000
+      internalID: -6793989994090505168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_17
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 42
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fcebd613c8364e10800000000000000
+      internalID: 2181493480060873968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_18
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 42
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7381b11b7d9deb0800000000000000
+      internalID: -4694483980893276231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_19
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 42
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac62988c439ff66b0800000000000000
+      internalID: -5300744231293737270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_20
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04496ca77dcd8fbf0800000000000000
+      internalID: -290239357929483200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_21
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ae32abef27e7160800000000000000
+      internalID: 7025178907114728036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_22
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff179aa8526b8740800000000000000
+      internalID: 5155322331414339574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_23
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8534a616217b8c60800000000000000
+      internalID: 7821469586261554572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_24
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a168e714889e902a0800000000000000
+      internalID: -6770623793351195110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_25
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af75256d249e4610800000000000000
+      internalID: 1607385039709241256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_26
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d771106bdba9da0800000000000000
+      internalID: -5937224569334563525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_27
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b44585a11ed392a0800000000000000
+      internalID: -6731792850615974727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_28
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58b9105505c93f40800000000000000
+      internalID: 5708810629278185562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_29
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14dc1f6a6a04b61b0800000000000000
+      internalID: -5662361021978653375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_30
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c404bd0c74ab5b0800000000000000
+      internalID: -5351886313538696164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_31
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5c3071c326feb40800000000000000
+      internalID: 5471700082502124963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_32
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444ad0cad9850a370800000000000000
+      internalID: 8331756744855102532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FortTiles_33
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 20
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608d9626f8f3b4980800000000000000
+      internalID: -8553673182196148218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8a62df93964642242b39e2b1ad4f5044
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":20.0,"y":20.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      FortTiles_0: -625986644886222416
+      FortTiles_1: -5482480607112533759
+      FortTiles_10: 6088769134128740361
+      FortTiles_11: 6022770062762904900
+      FortTiles_12: 8346180821403280984
+      FortTiles_13: -2502408060111511658
+      FortTiles_14: -2455295510515233197
+      FortTiles_15: -2414084029949182775
+      FortTiles_16: -6793989994090505168
+      FortTiles_17: 2181493480060873968
+      FortTiles_18: -4694483980893276231
+      FortTiles_19: -5300744231293737270
+      FortTiles_2: 9030742369619175639
+      FortTiles_20: -290239357929483200
+      FortTiles_21: 7025178907114728036
+      FortTiles_22: 5155322331414339574
+      FortTiles_23: 7821469586261554572
+      FortTiles_24: -6770623793351195110
+      FortTiles_25: 1607385039709241256
+      FortTiles_26: -5937224569334563525
+      FortTiles_27: -6731792850615974727
+      FortTiles_28: 5708810629278185562
+      FortTiles_29: -5662361021978653375
+      FortTiles_3: -4593515774402284644
+      FortTiles_30: -5351886313538696164
+      FortTiles_31: 5471700082502124963
+      FortTiles_32: 8331756744855102532
+      FortTiles_33: -8553673182196148218
+      FortTiles_4: 9025886859051910265
+      FortTiles_5: 3371871046515084707
+      FortTiles_6: -5520071516270414197
+      FortTiles_7: -4752164098603687500
+      FortTiles_8: 6760334558023268947
+      FortTiles_9: -6862086499640953703
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
