@@ -1,6 +1,8 @@
 using UnityEngine;
 using CodeMonkey.Utils;
 using UnityEngine.InputSystem;
+using Unity.VisualScripting;
+using UnityEngine.EventSystems;
 
 public class AimGun : MonoBehaviour
 {
@@ -10,9 +12,13 @@ public class AimGun : MonoBehaviour
     private Animator fire;
     private SpriteRenderer playerSprite;
     private SpriteRenderer gunSprite;
-
+    public Transform gunPoint;
+    public Vector3 gunPointPos;
+    public Material tracerMaterial;
+    public bool hitEnemy;
+    
     private void Awake()
-    {
+    { 
         playerSprite = GetComponent<SpriteRenderer>();
         gun = GameObject.Find("Gun");
         gunSprite = GameObject.Find("Gun").GetComponent<SpriteRenderer>();
@@ -21,6 +27,7 @@ public class AimGun : MonoBehaviour
     }
     private void Update()
     {
+        gunPointPos = gunPoint.transform.position;
         AimHandler();
         ShootHandler();
     }
@@ -44,11 +51,42 @@ public class AimGun : MonoBehaviour
         }
     }
 
+
     private void ShootHandler()
     {
+        Vector3 mousePos = UtilsClass.GetMouseWorldPosition();
+        Vector3 gunTip = gunPoint.transform.position;
         if (shoot.WasPressedThisFrame())
         {
             fire.SetTrigger("Shoot");
+            RaycastHit2D hit = Physics2D.Linecast(gunTip, mousePos);
+            if (hit.collider != null && hit.collider.CompareTag("Enemy"))
+            {
+                Debug.Log("hit");
+                hitEnemy = true;
+            }
+            Tracer();
         }
+    }
+    private void Tracer()
+    {
+        Vector3 mousePos = UtilsClass.GetMouseWorldPosition();
+        Vector3 dir = (mousePos -  gunPointPos).normalized;
+        float eulerZ = UtilsClass.GetAngleFromVectorFloat(dir) - 90;
+        float distance = Vector3.Distance(gunPointPos, mousePos);
+        Vector3 tracerSpawn = gunPointPos + dir * distance * .5f;
+        World_Mesh worldMesh = World_Mesh.Create(tracerSpawn, eulerZ, 1f, distance, tracerMaterial, null, 10000);
+
+        float timer = .1f;
+        FunctionUpdater.Create(() =>
+        {
+            timer -= Time.deltaTime;
+            if (timer <= 0)
+            {
+                worldMesh.DestroySelf();
+                return true;
+            }
+            return false;
+        });
     }
 }
