@@ -6,6 +6,10 @@ TagManager:
   tags:
   - Enemy
   - BossTrigger
+  - Wall
+  - Key
+  - Door
+  - Floor
   layers:
   - Default
   - TransparentFX

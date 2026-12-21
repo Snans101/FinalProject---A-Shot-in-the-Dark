@@ -1,8 +1,9 @@
-using UnityEngine;
 using CodeMonkey.Utils;
-using UnityEngine.InputSystem;
+using System.Collections.Generic;
 using Unity.VisualScripting;
+using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
 
 public class AimGun : MonoBehaviour
 {
@@ -16,9 +17,12 @@ public class AimGun : MonoBehaviour
     public Vector3 gunPointPos;
     public Material tracerMaterial;
     public bool hitEnemy;
-    
+    private SFX sfx;
+
     private void Awake()
-    { 
+    {
+
+        sfx = GameObject.Find("SFX").GetComponent<SFX>();
         playerSprite = GetComponent<SpriteRenderer>();
         gun = GameObject.Find("Gun");
         gunSprite = GameObject.Find("Gun").GetComponent<SpriteRenderer>();
@@ -27,9 +31,13 @@ public class AimGun : MonoBehaviour
     }
     private void Update()
     {
-        gunPointPos = gunPoint.transform.position;
-        AimHandler();
-        ShootHandler();
+        if (Time.timeScale != 0)
+        {
+            gunPointPos = gunPoint.transform.position;
+            AimHandler();
+            ShootHandler();
+        }
+
     }
 
     private void AimHandler()
@@ -58,12 +66,16 @@ public class AimGun : MonoBehaviour
         Vector3 gunTip = gunPoint.transform.position;
         if (shoot.WasPressedThisFrame())
         {
+            sfx.shoot();
             fire.SetTrigger("Shoot");
             RaycastHit2D hit = Physics2D.Linecast(gunTip, mousePos);
             if (hit.collider != null && hit.collider.CompareTag("Enemy"))
             {
-                Debug.Log("hit");
-                hitEnemy = true;
+                Enemy hitEnemy = hit.collider.GetComponentInParent<Enemy>();
+                if (hitEnemy != null)
+                {
+                    hitEnemy.enemyHp = 0;
+                }
             }
             Tracer();
         }
